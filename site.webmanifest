@@ -1,0 +1,13 @@
+{
+  "name": "Benitoite Reserve ($BENI) — Depleted Gems RWA",
+  "short_name": "$BENI",
+  "description": "$BENI fixed-supply RWA token backed by certified benitoite from the closed San Benito mine in California.",
+  "start_url": "/beni/",
+  "display": "standalone",
+  "background_color": "#0A0E14",
+  "theme_color": "#1E5AA8",
+  "icons": [
+    { "src": "beni_favicon_64.png", "sizes": "64x64", "type": "image/png" },
+    { "src": "beni_favicon_256.png", "sizes": "256x256", "type": "image/png" }
+  ]
+}
