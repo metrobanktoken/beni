@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Benitoite Reserve ($BENI) — Depleted Gems RWA</title>
+<meta name="description" content="$BENI fixed-supply RWA token backed by certified benitoite from the closed San Benito mine in California. Ethereum ↔ BSC ↔ Solana.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://metrobanktoken.github.io/beni/">
+<meta property="og:title" content="Benitoite Reserve ($BENI) — Depleted Gems RWA">
+<meta property="og:description" content="$BENI fixed-supply RWA token backed by certified benitoite from California.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://metrobanktoken.github.io/beni/">
+<meta property="og:image" content="https://metrobanktoken.github.io/beni/beni_og_1200x630.png">
+<meta property="og:site_name" content="Depleted Gems RWA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Benitoite Reserve ($BENI) — Depleted Gems RWA">
+<meta name="twitter:description" content="$BENI fixed-supply RWA token backed by certified benitoite.">
+<meta name="twitter:image" content="https://metrobanktoken.github.io/beni/beni_og_1200x630.png">
+<link rel="icon" href="beni_favicon_64.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="style.css">
+<script src="seo.js" defer></script>
+</head>
+<body>
+<header class="dgr-header">
+  <div class="dgr-logo">💎 $BENI <span>BENITOITE RESERVE</span></div>
+  <nav class="dgr-nav">
+    <a href="index.html" class="active">Terminal</a><a href="tokens.html">Tokens</a><a href="token-beni.html">$BENI</a><a href="energy.html">Energy</a><a href="carbon.html">Carbon</a><a href="gems.html">Gems</a><a href="ai.html">AI</a><a href="invest.html">Invest</a><a href="buy.html">Buy</a><a href="whitepaper.html">Whitepaper</a>
+  </nav>
+  <div class="dgr-actions"><button class="theme-toggle" id="themeBtn" onclick="toggleTheme()">🌙</button></div>
+</header>
+
+<div class="contract-bar">
+  <b>$BENI Contract (Solana):</b> <code>8Z95uwuWtUpENTq5VbSAduDunbze9CE6hPQDynAP45Gh</code>
+  <a class="btn" href="buy.html">Buy $BENI first →</a>
+</div>
+
+<div class="ticker-wrap"><div class="ticker"></div></div>
+
+<header class="hero hero-bg" style="background-image:url('beni_hero_1920x1080.png')">
+  <h1>BENITOITE <span>RESERVE</span></h1>
+  <p class="tag">$BENI — Fixed-supply RWA token backed by certified benitoite from the closed San Benito mine in California.</p>
+  <div class="badge">ETHEREUM ↔ BSC ↔ SOLANA</div>
+</header>
+
+<div class="dgr-main">
+  <section class="section"><div id="crystal-holder"></div></section>
+  <section class="section">
+    <h2>Ecosystem Dashboard</h2>
+    <div class="grid" id="token-grid"></div>
+  </section>
+  <section class="section">
+    <h2>Ecosystem Modules</h2>
+    <div class="grid">
+      <div class="card"><div class="label">Green Energy</div><div class="value">Marketplace</div><div class="sub"><a href="energy.html">Open →</a></div></div>
+      <div class="card"><div class="label">Carbon Credits</div><div class="value">Registry</div><div class="sub"><a href="carbon.html">Open →</a></div></div>
+      <div class="card"><div class="label">Gemstones</div><div class="value">Marketplace</div><div class="sub"><a href="gems.html">Open →</a></div></div>
+      <div class="card"><div class="label">AI</div><div class="value">Marketplace</div><div class="sub"><a href="ai.html">Open →</a></div></div>
+      <div class="card"><div class="label">Islamic Finance</div><div class="value">Investments</div><div class="sub"><a href="invest.html">Open →</a></div></div>
+      <div class="card"><div class="label">Buy Token</div><div class="value">200+ Ways</div><div class="sub"><a href="buy.html">Open →</a></div></div>
+    </div>
+  </section>
+  <section class="section media-block">
+    <h2>Media</h2>
+    <img src="beni_og_1200x630.png" alt="$BENI OG" class="og-preview">
+  </section>
+</div>
+
+<canvas id="confetti"></canvas>
+<button class="fire-btn" id="fireBtn">🎉</button>
+<div id="dgr-bottom-ticker"></div>
+
+<footer>
+  Depleted Gems RWA · <a href="mailto:blackrocktokens@gmail.com">blackrocktokens@gmail.com</a><br>
+  $BENI Mint: <code>8Z95uwuWtUpENTq5VbSAduDunbze9CE6hPQDynAP45Gh</code><br>
+  Not financial advice. DYOR.
+</footer>
+
+<script src="theme.js"></script>
+<script src="counters.js"></script>
+<script src="confetti.js"></script>
+<script src="ticker.js"></script>
+<script src="ticker-bottom.js"></script>
+<script src="ticker-right.js"></script>
+<script src="data-tokens.js"></script>
+<script src="crystal.js"></script>
+<script src="ai-agent.js"></script>
+<script>
+(function(){
+  const g=document.getElementById('token-grid');
+  if(!g||!window.DGR_TOKENS) return;
+  g.innerHTML=window.DGR_TOKENS.map(t=>`
+    <div class="card">
+      <div class="label">${t.ticker}</div>
+      <div class="value">${t.name}</div>
+      <div class="sub">${t.gem} · ${t.origin}</div>
+      <div class="sub">${t.status} · Supply ${t.supply}</div>
+    </div>`).join('');
+})();
+</script>
+</body>
+</html>
